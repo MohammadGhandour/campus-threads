@@ -22,8 +22,8 @@ const navLinks = [
 export default function MobileNav({ open, onOpenChange }: MobileNavProps) {
   const pathname = usePathname();
 
-  const user = null;
-  const logout = () => { };
+  const user = null; // TODO: Replace with actual user state from auth context/store
+  const logout = () => { }; // TODO: Implement logout logic, e.g. API call to log out user and clear auth state
 
   const handleClose = () => onOpenChange(false);
 
@@ -47,14 +47,15 @@ export default function MobileNav({ open, onOpenChange }: MobileNavProps) {
 
 
         <div className="flex flex-col">
-          <Link
-            href="/customize"
-            onClick={handleClose}
-            className="m-4 link-btn"
-          >
-            <Sparkles size={20} />
-            Design Studio
-          </Link>
+          <Button asChild className="m-4">
+            <Link
+              href="/customize"
+              onClick={handleClose}
+            >
+              <Sparkles size={20} />
+              Design Studio
+            </Link>
+          </Button>
 
           {/* Navigation Links */}
           <nav className="flex flex-col">

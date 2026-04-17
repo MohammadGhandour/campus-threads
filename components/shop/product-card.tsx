@@ -3,6 +3,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Sparkles } from "lucide-react"
+import { formatCurrency } from "@/lib/utils"
 
 interface ProductCardProps {
   product: Product
@@ -10,10 +11,7 @@ interface ProductCardProps {
 
 export function ProductCard({ product: { slug, images, name, isCustomizable, colors, description, basePrice, sizes } }: ProductCardProps) {
   return (
-    <Link
-      href={`/shop/${slug}`}
-      className="group block overflow-hidden rounded-xl bg-card transition-shadow hover:shadow-lg hover:shadow-primary/20"
-    >
+    <Link href={`/shop/${slug}`} className="group product-card">
       <div className="relative aspect-square overflow-hidden bg-secondary">
         <Image
           src={images[0]}
@@ -54,7 +52,7 @@ export function ProductCard({ product: { slug, images, name, isCustomizable, col
           {description}
         </p>
         <div className="mt-2 flex items-baseline justify-between">
-          <span className="text-lg font-semibold">${basePrice}</span>
+          <span className="text-lg font-semibold">{formatCurrency(basePrice)}</span>
           <span className="text-xs text-muted-foreground">
             {sizes.length > 1 ? `${sizes.length} sizes` : sizes[0]}
           </span>

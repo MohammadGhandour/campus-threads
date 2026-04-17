@@ -19,8 +19,8 @@ const navLinks = [
 export default function Header() {
   const pathname = usePathname();
 
-  const user = false;
-  const openCart = () => { };
+  const user = false; // TODO: Replace with actual user state from auth context/store
+  const openCart = () => { }; // TODO: Implement cart opening logic, e.g. open cart sidebar/drawer
   const itemCount = 0;
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
 

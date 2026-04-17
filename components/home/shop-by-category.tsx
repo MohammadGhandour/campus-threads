@@ -8,7 +8,7 @@ export default function ShopByCategory() {
     <section className="py-16 sm:py-20">
       <div className="wrapper">
         <div className="text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Shop by Category</h2>
+          <h2 className="section-title">Shop by Category</h2>
           <p className="mt-4 text-muted-foreground">Find your perfect fit</p>
         </div>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

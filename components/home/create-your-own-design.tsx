@@ -19,7 +19,7 @@ export default function CreateYourOwnDesign() {
       <div className="wrapper">
         <div className="grid items-center gap-8 lg:grid-cols-2">
           <div className="text-primary-foreground">
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="section-title">
               Create Your Own Design
             </h2>
             <p className="mt-4 text-lg text-primary-foreground/80">

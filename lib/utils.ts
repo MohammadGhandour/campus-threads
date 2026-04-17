@@ -9,6 +9,10 @@ export function cn(...inputs: ClassValue[]) {
 
 export const delay = (ms = 500) => new Promise(resolve => setTimeout(resolve, ms))
 
+export function formatCurrency(amount: number, currency = "USD"): string {
+  return new Intl.NumberFormat("en-US", { style: "currency", currency }).format(amount)
+}
+
 export function getCategoryImage(categoryId: string): StaticImageData {
   const images: Record<string, StaticImageData> = {
     hoodies: blackHoodie,
@@ -16,6 +20,5 @@ export function getCategoryImage(categoryId: string): StaticImageData {
     caps: cap,
     accessories: bag
   };
-
   return images[categoryId] || images.hoodies;
 };

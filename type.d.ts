@@ -18,6 +18,8 @@ declare global {
     careInstructions: string
     featured?: boolean
   }
+
+  type SortOption = 'newest' | 'price-asc' | 'price-desc' | 'popular'
 }
 
 export { }

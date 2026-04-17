@@ -1,7 +1,7 @@
 import { backpack, bag, beanie, blackHoodie, bottle, campusSock, cap, croppedCampusHoodie, enamelPin, fitTshirt, grayHoodie, laptopSleeve, longSleeve, oversizedTshirt, snapback, truckerHat, tshirt, tshirt2, vintageHoodie, vintageTshirt, zipFleeceHoodie } from "@/constants/images";
 import { delay } from "../utils"
 
-export const products: Product[] = [
+export const PRODUCTS: Product[] = [
   // HOODIES
   {
     id: 'hoodie-1',
@@ -9,7 +9,7 @@ export const products: Product[] = [
     slug: 'classic-campus-hoodie',
     description: 'Our signature heavyweight hoodie, perfect for those chilly campus mornings. Features a relaxed fit with a kangaroo pocket and adjustable drawstring hood.',
     category: 'hoodies',
-    basePrice: 65,
+    basePrice: 64.99,
     images: [
       blackHoodie,
       grayHoodie,
@@ -32,7 +32,7 @@ export const products: Product[] = [
     slug: 'vintage-washed-hoodie',
     description: 'Pre-washed for that perfectly worn-in feel from day one. This relaxed fit hoodie gets softer with every wash.',
     category: 'hoodies',
-    basePrice: 72,
+    basePrice: 71.99,
     images: [
       vintageHoodie,
     ],
@@ -52,7 +52,7 @@ export const products: Product[] = [
     slug: 'zip-up-fleece-hoodie',
     description: 'Ultra-soft fleece-lined zip-up hoodie with ribbed cuffs and hem. Perfect for layering.',
     category: 'hoodies',
-    basePrice: 78,
+    basePrice: 77.99,
     images: [
       zipFleeceHoodie,
     ],
@@ -72,7 +72,7 @@ export const products: Product[] = [
     slug: 'cropped-campus-hoodie',
     description: 'Trendy cropped silhouette with a relaxed fit. Perfect with high-waisted jeans or leggings.',
     category: 'hoodies',
-    basePrice: 58,
+    basePrice: 57.99,
     images: [
       croppedCampusHoodie,
     ],
@@ -94,7 +94,7 @@ export const products: Product[] = [
     slug: 'essential-cotton-tee',
     description: 'The perfect everyday tee. Pre-shrunk, ring-spun cotton for ultimate comfort and durability.',
     category: 'tees',
-    basePrice: 28,
+    basePrice: 27.99,
     images: [
       tshirt,
       tshirt2,
@@ -118,7 +118,7 @@ export const products: Product[] = [
     slug: 'oversized-boxy-tee',
     description: 'Trendy oversized fit with dropped shoulders. The perfect canvas for your custom designs.',
     category: 'tees',
-    basePrice: 35,
+    basePrice: 34.99,
     images: [
       oversizedTshirt,
     ],
@@ -138,7 +138,7 @@ export const products: Product[] = [
     slug: 'performance-dri-fit-tee',
     description: 'Moisture-wicking athletic tee, perfect for workouts or active days on campus.',
     category: 'tees',
-    basePrice: 38,
+    basePrice: 37.99,
     images: [
       fitTshirt,
     ],
@@ -158,7 +158,7 @@ export const products: Product[] = [
     slug: 'vintage-ringer-tee',
     description: 'Classic ringer tee with contrasting collar and sleeve bands. Retro vibes, modern comfort.',
     category: 'tees',
-    basePrice: 32,
+    basePrice: 31.99,
     images: [
       vintageTshirt,
     ],
@@ -178,7 +178,7 @@ export const products: Product[] = [
     slug: 'long-sleeve-campus-tee',
     description: 'Comfortable long sleeve tee for cooler days. Slim fit with ribbed cuffs.',
     category: 'tees',
-    basePrice: 38,
+    basePrice: 37.99,
     images: [
       longSleeve,
     ],
@@ -200,7 +200,7 @@ export const products: Product[] = [
     slug: 'classic-dad-hat',
     description: 'The quintessential dad hat with a slightly curved brim and adjustable strap. Unstructured for a relaxed look.',
     category: 'caps',
-    basePrice: 28,
+    basePrice: 27.99,
     images: [
       cap,
     ],
@@ -222,7 +222,7 @@ export const products: Product[] = [
     slug: 'structured-snapback',
     description: 'Classic snapback with a flat brim and structured crown. Adjustable snap closure fits most.',
     category: 'caps',
-    basePrice: 32,
+    basePrice: 31.99,
     images: [
       snapback,
     ],
@@ -242,7 +242,7 @@ export const products: Product[] = [
     slug: 'knit-beanie',
     description: 'Cozy ribbed knit beanie for cold campus days. Features a fold-over cuff for adjustable fit.',
     category: 'caps',
-    basePrice: 24,
+    basePrice: 23.99,
     images: [
       beanie,
     ],
@@ -263,7 +263,7 @@ export const products: Product[] = [
     slug: 'mesh-trucker-hat',
     description: 'Classic trucker style with foam front and mesh back. Adjustable snapback closure.',
     category: 'caps',
-    basePrice: 26,
+    basePrice: 25.99,
     images: [
       truckerHat,
     ],
@@ -285,7 +285,7 @@ export const products: Product[] = [
     slug: 'canvas-tote-bag',
     description: 'Durable canvas tote perfect for books, laptops, or everyday essentials. Features inner pocket.',
     category: 'accessories',
-    basePrice: 24,
+    basePrice: 23.99,
     images: [
       bag,
     ],
@@ -306,7 +306,7 @@ export const products: Product[] = [
     slug: 'drawstring-backpack',
     description: 'Lightweight drawstring bag perfect for the gym or quick trips. Features zippered front pocket.',
     category: 'accessories',
-    basePrice: 18,
+    basePrice: 17.99,
     images: [
       backpack,
     ],
@@ -326,7 +326,7 @@ export const products: Product[] = [
     slug: 'laptop-sleeve',
     description: 'Padded neoprene sleeve to protect your laptop in style. Available in 13" and 15" sizes.',
     category: 'accessories',
-    basePrice: 32,
+    basePrice: 31.99,
     images: [
       laptopSleeve,
     ],
@@ -346,7 +346,7 @@ export const products: Product[] = [
     slug: 'campus-socks-3-pack',
     description: 'Comfortable crew socks with cushioned sole. Pack of 3 pairs.',
     category: 'accessories',
-    basePrice: 22,
+    basePrice: 21.99,
     images: [
       campusSock,
     ],
@@ -366,7 +366,7 @@ export const products: Product[] = [
     slug: 'water-bottle',
     description: 'Insulated stainless steel water bottle keeps drinks cold for 24hrs or hot for 12hrs. 20oz capacity.',
     category: 'accessories',
-    basePrice: 28,
+    basePrice: 27.99,
     images: [
       bottle,
     ],
@@ -387,7 +387,7 @@ export const products: Product[] = [
     slug: 'enamel-pin-set',
     description: 'Set of 3 collectible enamel pins featuring campus-inspired designs.',
     category: 'accessories',
-    basePrice: 15,
+    basePrice: 14.99,
     images: [
       enamelPin,
     ],
@@ -401,8 +401,3 @@ export const products: Product[] = [
     careInstructions: 'Wipe clean with soft cloth',
   },
 ]
-
-export async function getFeaturedProducts(): Promise<Product[]> {
-  await delay();
-  return products.filter(p => p.featured);
-}

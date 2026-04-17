@@ -18,8 +18,6 @@ export default function Page() {
         <Featured />
         <Newsletter />
       </main>
-
-      <Footer />
     </div>
   )
 }

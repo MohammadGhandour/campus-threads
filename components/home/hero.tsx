@@ -27,9 +27,8 @@ function LeftHero() {
       <h1 className="mt-6 tagline">
         Wear Your <span className="text-primary">Creativity</span>
       </h1>
-      <p className="mt-6 text-pretty text-lg text-muted-foreground sm:text-xl">
-        Design custom apparel with AI-powered tools. From hoodies to caps,
-        create unique pieces that express your individual style.
+      <p className="mt-6 sub-tagline">
+        Design custom apparel with AI-powered tools. From hoodies to caps, create unique pieces that express your individual style.
       </p>
       <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
         <Button asChild size="lg" className="gap-2">
